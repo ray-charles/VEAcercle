@@ -660,6 +660,8 @@ strong{font-weight:700;color:var(--wine-deep)}
 /* Both films are 16:9. The frame's default 3:2 / 16:10 would letterbox
    or distort them, so video frames match the footage exactly. */
 .hero-media.is-video{aspect-ratio:16/9}
+/* Testimonial montage (Dec 2026) is vertical 9:16: narrow centred frame. */
+.hero-media.is-video.is-vertical{aspect-ratio:9/16;max-width:360px;margin-left:auto;margin-right:auto}
 .hero-media video{object-fit:cover;background:#000}
 /* Same frame on a light section: the white border and deep shadow only
    read against the dark hero. */
@@ -1082,10 +1084,10 @@ footer p{font-size:.78rem;color:var(--ink-soft)}
       <p class="eyebrow">En vidéo</p>
       <h2>Ce qu'elles en disent, <em>dans leurs mots&nbsp;?</em></h2>
     </div>
-    <figure class="hero-media is-video on-light reveal" style="margin-top:0">
-      <video controls preload="none" playsinline poster="temoignages-poster.jpg"
+    <figure class="hero-media is-video is-vertical on-light reveal" style="margin-top:0">
+      <video controls preload="none" playsinline poster="temoignages-vertical-poster.jpg"
              aria-label="Témoignages vidéo de participantes du Cercle de Voix">
-        <source src="temoignages.mp4" type="video/mp4">
+        <source src="temoignages-vertical.mp4" type="video/mp4">
       </video>
     </figure>
   </div>
